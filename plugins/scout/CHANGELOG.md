@@ -1,5 +1,28 @@
 # Scout plugin changelog
 
+## 0.16.0 (2026-11-21)
+
+Builder 3.12.0, from ADVOS's review of the first in-place analysis (fourteen items):
+
+- **Findings report:** headings read "H2: Title"; under each, "What the documents show", "Why a buyer
+  will look" and the recommended action are labeled bullets; scope lists are bullets.
+- **"Missing / Open Item"** replaces "What is needed" in the report, the request letter, the analysis
+  workbook and the tracker.
+- **Ask, then tighten:** after building the report, Scout asks the user, finding by finding, for context
+  that would close or sharpen a finding, records it as the user's account, and rebuilds every output.
+- **A tool's limit never reaches the client.** A file is reported unreadable only after every rung of
+  the ladder (`read_attempts`); "storage service" and "could not deliver" are refused in client text.
+- **No lines the client cannot tell apart:** two current rows that read the same are refused, and so is
+  a request list with two identical lines.
+- **Signatures:** a read document stays "Not determined" only after its signature page was viewed;
+  `signature_expected: false` (minutes, non-binding term sheets) means no signature request, and
+  unsigned minutes become one best-practice recommendation, never a list.
+- **Blank forms** are standard forms, never agreements with the company as its own counterparty; a
+  status ("Not determined", "not read") can never be a document's name.
+- **Letter layout:** smaller page header, fewer stranded rows.
+- **The working folder is in the licensee's storage before work starts**; Scout stops and says what to
+  fix rather than working only in its own workspace.
+
 ## 0.15.1 (2026-11-19)
 
 From ADVOS's first runs:
