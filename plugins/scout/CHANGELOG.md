@@ -1,5 +1,17 @@
 # Scout plugin changelog
 
+## 0.16.1 (2026-11-30)
+
+Method only:
+
+- **A brand per company.** A firm that delivers under more than one name keeps `brand - <Name>.json`
+  files beside `brand.json`; the company log's new `brand` column says which one each company uses
+  (empty means `brand.json`), asked once at setup. The build brand file is written from that company's
+  brand. From ADVOS, whose TDA engagements and law-firm clients carry different names.
+- **Check storage before saying something is missing.** Scout never reports that a room or working
+  folder is missing, or must be created, from the company log alone; it lists the storage and corrects
+  the log.
+
 ## 0.16.0 (2026-11-21)
 
 Builder 3.12.0, from ADVOS's review of the first in-place analysis (fourteen items):
