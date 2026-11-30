@@ -1,5 +1,23 @@
 # Scout plugin changelog
 
+## 0.17.0 (2026-11-30)
+
+Builder 3.13.0. **Scope is settled before reading**, decided with the ADVOS team:
+
+- Scope is a boundary someone with authority draws (the company, the engagement letter, or the
+  licensee's lead), recorded before any reading, never inferred by Scout. Asked once at intake or before
+  the first contracts or analysis run; recorded with who drew it and when.
+- A boundary by where or when (folders, dates, counterparties, a named set): documents outside are never
+  opened. A boundary by what documents are ("commercial contracts only"): each candidate gets a
+  classification read, opened only far enough to identify it.
+- Every file ends in one state, never blurred: read in full, classified out, or outside the boundary
+  and never opened. An in-scope document that points outside is raised with the user, never followed or
+  dropped silently.
+- The findings report's scope section states the boundary and who drew it, and lists the three states
+  apart; the analysis workbook and the Contract Tracker show the boundary. The builder refuses a findings
+  record with no boundary, a boundary with no one who drew it, states that do not fit the boundary, and
+  any description of a document nobody opened.
+
 ## 0.16.1 (2026-11-30)
 
 Method only:
