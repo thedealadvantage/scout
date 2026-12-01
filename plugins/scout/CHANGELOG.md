@@ -1,5 +1,19 @@
 # Scout plugin changelog
 
+## 0.18.0 (2026-12-01)
+
+Builder 3.14.0, from ADVOS's review of the rebuilt in-place analysis:
+
+- **The legend reads "Prepared at the direction of Counsel."** on every deliverable, and in the privilege
+  forms' marking clause. Records written with the old capitalization are accepted and print the new one.
+- **Files on a card.** When Scout builds a deliverable or drafts an email, it presents each file as a
+  card in the chat, so the user can open it, preview it beside the chat, or find it in its folder.
+- **A design choice is not a defect** (equity findings): Scout asks the reviewing lawyer whether a term
+  such as single-trigger acceleration, pool size or a vesting schedule was deliberate and, if so, frames
+  it as how a buyer may react, keeping "worth a legal review" for real legal uncertainty; asks why two
+  figures differ before recommending a fix; checks every grant before citing a term from one and says
+  whether it is the standard form; and lists every consent that touches each grant.
+
 ## 0.17.0 (2026-11-30)
 
 Builder 3.13.0. **Scope is settled before reading**, decided with the ADVOS team:

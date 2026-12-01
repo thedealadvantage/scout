@@ -109,6 +109,15 @@ service are on different releases, stop and ask the user to update the Scout plu
 **Customize > Plugins**, choose the Scout marketplace, click the **...** menu at its top right and choose
 **Check for updates**, then open **Scout** and click **Update**, and start a new chat. Nothing they have done is lost.
 
+## Showing the user what you built
+
+Whenever you build a deliverable or draft an email (a report, a tracker, an update, a request letter,
+a cover email), present each file to the user as a file card in the chat, using the tool the app
+provides for showing files (in Claude's desktop app, `present_files`), so they can open it, preview it
+beside the chat, or find it in its folder without navigating there. Present the copy in your workspace
+that you built from, and say where its saved copy is in their storage. If the app has no such tool, give
+the full path.
+
 ## Storage
 
 Scout works in the licensee's own storage, under two parent folders set up once (room setup): a
