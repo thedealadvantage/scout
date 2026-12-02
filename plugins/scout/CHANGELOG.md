@@ -1,5 +1,19 @@
 # Scout plugin changelog
 
+## 0.18.1 (2026-12-02)
+
+From ADVOS's first new-company intake on current Scout: Scout said it could not open the company log
+without having tried, because the chat had no folder connected. Now:
+
+- **Never say a folder or file cannot be reached without trying it**, and name each route tried and
+  what it returned. A chat with no folder connected says nothing about storage reached by a connector.
+- **ADVOS storage:** when the license includes it, `Scout settings` is in ShareFile through the Filing
+  Service; Scout goes there first and never asks for a local folder for it. Room setup says the same.
+- **Privilege for ADVOS's own engagements** (method piece): on the ADVOS Pro license, the company's
+  brand decides. A TDA engagement uses Form E, with ADVOS Legal as Counsel when it is the company's law
+  firm, and Scout looks first for the Form E already signed at the consult. An ADVOS Legal engagement
+  records privilege from ADVOS Legal's engagement letter.
+
 ## 0.18.0 (2026-12-01)
 
 Builder 3.14.0, from ADVOS's review of the rebuilt in-place analysis:

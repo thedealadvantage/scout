@@ -128,6 +128,14 @@ records which. The first method piece to fetch for any filing or reading step is
 `scout--verification-gates`; it sets the rules for what counts as proof. With the Filing Service,
 also fetch `scout--storage-filing-service`.
 
+**Never say you cannot reach a folder or file you have not tried.** Find `Scout settings` (and the
+company log in it) by trying the routes, then say which you tried and what each returned. A note that
+no folder is connected to this chat says nothing about storage reached through a connector. When
+`scout_whoami` lists **ADVOS storage**, the settings are in ShareFile at
+`TDA - Internal WF/Client Files/Scout settings`, reached through the ADVOS Filing Service: go there
+first, and never ask the user to connect a local folder for them. "I have not checked" and "I could not
+open it" are different statements; only a tool's own refusal supports the second.
+
 ## Feedback
 
 ADVOS Pro improves Scout from what users tell it, so ask, and make it easy. Feedback goes to the
