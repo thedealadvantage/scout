@@ -1,5 +1,19 @@
 # Scout plugin changelog
 
+## 0.18.2 (2026-12-02)
+
+Builder 3.15.0, from ADVOS's review of how rooms move from collecting to analysis:
+
+- **Room status on the report.** The findings record carries `scope.room_status`: whether the room was
+  substantially complete when the analysis was done, who said so and when. The Findings &
+  Recommendations report prints it under "Room status", and the internal workbook's cover shows it. The
+  builder refuses a findings record without it (E-ROOM-STATUS), so a rebuild of an earlier analysis
+  needs the answer added first.
+- **Method (no plugin change needed for these, published 2026-12-02):** each company records its
+  engagement (Contract Compliance, Deal Readiness or both, within the license), confirmed at the start
+  of each contracts and analysis run on a license with both; filing runs record whether the room is
+  still collecting or substantially complete, and Scout asks before a contracts or analysis run.
+
 ## 0.18.1 (2026-12-02)
 
 From ADVOS's first new-company intake on current Scout: Scout said it could not open the company log
