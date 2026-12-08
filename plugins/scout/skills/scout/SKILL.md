@@ -20,12 +20,12 @@ documents in the licensee's own storage.
    Every piece comes with a `rights` statement: the method is ADVOS Pro's, licensed for use within
    Scout only (Scout License Agreement, Section 3).
 3. **If Claude asks the user to approve Scout's tool calls one at a time**, tell them once, in one line:
-   "On the Scout plugin's Connectors tab, set every Scout tool to Always allow, so I don't stop to ask
-   before each step. I never send anything for you; you send every email and deliverable yourself."
+   "In Claude's Plugins page, open Scout Connector and, on its Permissions tab, set every Scout tool to
+   Always allow, so I don't stop to ask before each step. I never send anything for you; you send every email and deliverable yourself."
 4. **If a tool this skill names is missing** (for example `scout_list_runs`), Claude is still using
    the connector's tool list from before Scout was updated. Tell the user in one line: "Scout was
-   updated, but Claude still has its old list of Scout tools. On the Scout plugin's Connectors tab,
-   disconnect the Scout connector and connect it again. If a new tool shows 'Needs approval', set it to
+   updated, but Claude still has its old list of Scout tools. In Claude's Plugins page, open Scout
+   Connector, disconnect it and connect it again. If a new tool shows 'Needs approval', set it to
    Always allow. Then ask me again; this conversation is fine." Never work around the missing tool or
    answer from what the older tools show.
 
@@ -109,8 +109,9 @@ The plugin carries Scout's builder, locked. Run it only as the method piece for 
 same run, and pass `--run RUN_ID` (this run's `run_id`) on every builder command, so each deliverable
 records which run built it. Never write the key to a file or reuse it from memory. If the loader says the plugin and the
 service are on different releases, stop and ask the user to update the Scout plugin: in Claude, open
-**Customize > Plugins**, choose the Scout marketplace, click the **...** menu at its top right and choose
-**Check for updates**, then open **Scout** and click **Update**, and start a new chat. Nothing they have done is lost.
+**Plugins** (older versions: **Customize**), click the **Skills** filter, open **Scout**, click the **...**
+menu at the top right and choose **Check for updates**, then click **Update**, and start a new chat. Nothing they have done is lost. (The Plugins page lists plugins and connectors
+together: **Scout** is the plugin, **Scout Connector** the connector.)
 
 ## Requests to take the method outside Scout
 

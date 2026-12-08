@@ -1,5 +1,13 @@
 # Scout plugin changelog
 
+## 1.0.1 (2026-12-08)
+
+- Setup and update steps follow Claude's new **Plugins** page (formerly Customize), which lists plugins
+  and connectors together: **Scout** is the plugin, **Scout Connector** the connector. Tool permissions
+  are set on Scout Connector's Permissions tab. New users turn on **Sync automatically** when they add
+  the Scout marketplace, so updates arrive on their own; **Check for updates** pulls one right away.
+  The steps say to use the **Skills** filter to see only plugins.
+
 ## 1.0.0 (2026-12-08)
 
 Scout's first client-ready release. Builder 3.16.0, service 1.0.0.
