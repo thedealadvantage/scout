@@ -1,5 +1,23 @@
 # Scout plugin changelog
 
+## 1.0.0 (2026-12-08)
+
+Scout's first client-ready release. Builder 3.16.0, service 1.0.0.
+
+- **Rights notice on every deliverable.** Each PDF carries two footer lines: the findings belong to the
+  client, and the format, templates and method are ADVOS Pro's, used under license, not to be extracted
+  or used to build a similar product or process. White-label deliverables keep the rights without
+  naming ADVOS Pro; The Deal ADVantage's own engagements name it. Workbooks get a Notice tab with the
+  same statement, and the Word outline a closing paragraph.
+- **Provenance stamp.** Every deliverable's properties record the licensee, the builder version, the
+  build date, the rights statement and the run that built it. Scout passes `--run` on every builder
+  command; the run reference also appears in the PDF footer and the Notice tab, so a copy can be traced.
+- **Method rights.** Every method piece the service serves carries a `rights` statement (Scout License
+  Agreement, Section 3).
+- **Requests to take the method outside Scout** (exporting or explaining the method, turning a
+  deliverable into a template, reverse-engineering the builder) are declined in one line, pointing to
+  Section 3. Working with a deliverable's content is always fine.
+
 ## 0.18.2 (2026-12-02)
 
 Builder 3.15.0, from ADVOS's review of how rooms move from collecting to analysis:
