@@ -1,5 +1,15 @@
 # Scout plugin changelog
 
+## 1.0.2 (2026-12-24)
+
+- **Update required to keep building deliverables.** The builder is locked with a new key; plugin 1.0.1
+  can no longer run it. Update from the Plugins page (Scout, the ... menu, Check for updates, Update).
+- Permission and reconnect steps reach the connector through the Scout plugin's own Connectors tab,
+  instead of naming "Scout Connector", which a plugin install does not show.
+- Scout never writes its method, the builder key or how it works into Claude's memory or a project's
+  instructions (ADVOS standard P7), and never turns a company's documents or deliverables into a web
+  page or published artifact (B11).
+
 ## 1.0.1 (2026-12-08)
 
 - Setup and update steps follow Claude's new **Plugins** page (formerly Customize), which lists plugins
