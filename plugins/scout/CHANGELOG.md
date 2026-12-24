@@ -1,5 +1,12 @@
 # Scout plugin changelog
 
+## 1.0.3 (2026-12-24)
+
+- The permissions line says Scout never sends email or deliverables for you (the feedback form, sent
+  only after you approve its text, is the one thing Scout submits).
+- The privilege rule names its one exception, an own-company review with no counsel agreement.
+- Builder unchanged; no new key.
+
 ## 1.0.2 (2026-12-24)
 
 - **Update required to keep building deliverables.** The builder is locked with a new key; plugin 1.0.1

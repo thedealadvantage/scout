@@ -11,5 +11,5 @@ Connect. To update: open Scout on the Plugins page (Skills filter), use its ... 
 - Scout privacy, security and subprocessors: https://thedealadvantage.com/scout-privacy
 - Questions: info@thedealadvantage.com
 
-Current version: 1.0.2. Copyright ADVOS Pro LLC. All rights reserved. The files here are provided only
+Current version: 1.0.3. Copyright ADVOS Pro LLC. All rights reserved. The files here are provided only
 for use with a Scout license and may not be copied or modified.

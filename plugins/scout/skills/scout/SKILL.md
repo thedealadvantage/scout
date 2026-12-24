@@ -21,7 +21,7 @@ documents in the licensee's own storage.
    Scout only (Scout License Agreement, Section 3).
 3. **If Claude asks the user to approve Scout's tool calls one at a time**, tell them once, in one line:
    "In Claude's Plugins page, open Scout, go to its Connectors tab, open the connector listed there and,
-   on its Permissions tab, set every Scout tool to Always allow, so I don't stop to ask before each step. I never send anything for you; you send every email and deliverable yourself."
+   on its Permissions tab, set every Scout tool to Always allow, so I don't stop to ask before each step. I never send email or deliverables for you; you send them yourself."
 4. **If a tool this skill names is missing** (for example `scout_list_runs`), Claude is still using
    the connector's tool list from before Scout was updated. Tell the user in one line: "Scout was
    updated, but Claude still has its old list of Scout tools. In Claude's Plugins page, open Scout, go
@@ -104,7 +104,8 @@ A new company starts with privilege state `pending`. Before analysis, its privil
 recorded; which instrument that takes, if any, depends on who is doing the work. Right after adding a company, start an
 `intake` run, fetch `scout--privilege-step`, and follow it: it says which form fits the lens, how to
 prepare it with the user, and how to confirm and record the signed copy. Never record a privilege
-state on the user's word alone.
+state on the user's word alone (the one exception, an own-company review with no counsel agreement,
+is in `scout--privilege-step`).
 
 ## The builder
 
