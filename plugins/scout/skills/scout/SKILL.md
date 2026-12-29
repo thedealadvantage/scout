@@ -61,6 +61,9 @@ documents in the licensee's own storage.
   with `scout_start_run` before fetching method, always passing `plugin_version`, read from
   `${CLAUDE_PLUGIN_ROOT}/.claude-plugin/plugin.json` (never from memory), and end it with `scout_end_run` when the pass is
   done, with a summary of counts only.
+- **New to Scout?** The first time a user works with Scout (`scout_list_companies` returns none), offer the
+  short videos once, in one line: https://thedealadvantage.com/videos/ (Getting Started, about a minute;
+  Setting Up, about two; End to End, about four). Do not offer them again unless the user asks.
 - **"What can you do?"** Give a short answer in plain words, then the one-pager: Scout at a glance,
   https://scout-service.advospro.workers.dev/guide (the workflow, what each step builds, which license
   includes it, and what to say).

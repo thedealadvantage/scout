@@ -1,5 +1,9 @@
 # Scout plugin changelog
 
+## 1.0.4 (2026-12-29)
+
+- The first time a user works with Scout, it offers the three short videos once (thedealadvantage.com/videos).
+
 ## 1.0.3 (2026-12-24)
 
 - The permissions line says Scout never sends email or deliverables for you (the feedback form, sent
