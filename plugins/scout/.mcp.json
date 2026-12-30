@@ -2,7 +2,7 @@
   "mcpServers": {
     "scout": {
       "type": "http",
-      "url": "https://scout-service.advospro.workers.dev/mcp"
+      "url": "https://scout.thedealadvantage.com/mcp"
     }
   }
 }

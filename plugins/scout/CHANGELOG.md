@@ -1,5 +1,11 @@
 # Scout plugin changelog
 
+## 1.0.5 (2026-12-29)
+
+- Scout's connector moves to Scout's own address, scout.thedealadvantage.com, and the guide link with it.
+  After updating, disconnect the connector on the Scout plugin's Connectors tab and connect it again
+  (one sign-in). The old address keeps answering, so nothing stops working in between.
+
 ## 1.0.4 (2026-12-29)
 
 - The first time a user works with Scout, it offers the three short videos once (thedealadvantage.com/videos).
