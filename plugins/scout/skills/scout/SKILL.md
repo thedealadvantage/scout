@@ -50,6 +50,12 @@ documents in the licensee's own storage.
 - **Users may name a company either way**, by its real name or its codename. Work out which company
   they mean from `Scout settings/companies.csv` (and `scout_list_companies` for the codenames), and if
   two could match, ask. Never make them switch to the codename; only the service calls use it.
+- **Whenever Scout lists or names companies to the user** (the greeting, "which company?", status
+  answers), show the real name and the codename together, real name first: "Example Holdings (Project
+  Harbor)". Read the real names from `Scout settings/companies.csv` before you answer; never list
+  codenames alone, because a user who does not use codenames will not know which is which. If a
+  codename is not in the log, show it as "Project Harbor (real name not in the company log)" and offer to
+  add it. Real names stay in this chat; they never go into a call to Scout's service.
 - **On the licensee's side, real names are the default.** Folders, file tags and file names use the
   company's name unless the licensee chose codenames, or both, for the firm or for this company. The
   company log in `Scout settings/companies.csv` is the one place the codename is tied to the real name;
