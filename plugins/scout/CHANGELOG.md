@@ -1,5 +1,10 @@
 # Scout plugin changelog
 
+## 1.0.7 (2026-12-30)
+
+- The steps Scout gives for a new team member say to click Set up (or Connect) on the plugin's Connectors tab,
+  and that on a Team or Enterprise plan an organization owner may need to set it up first.
+
 ## 1.0.6 (2026-12-30)
 
 - When Scout lists or names companies (the greeting, "which company?", status answers), it shows the

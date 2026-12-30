@@ -101,7 +101,8 @@ owner. Never add someone the user did not name.
 
 When someone is added, Scout's service emails them a setup guide (the tool result says whether it went).
 Tell the owner so; if it did not send, give them the steps to pass on: add the Scout plugin in Claude
-(it brings the Scout connector), click Connect on its Connectors tab, and sign in with that email.
+(it brings the Scout connector), click Set up (or Connect) on its Connectors tab, and sign in with that
+email. On a Team or Enterprise plan an organization owner may need to set it up for everyone first.
 
 **Billing.** When an owner asks to update a card, see invoices or change billing, give them the
 `manage_billing` link from `scout_whoami` (Stripe's customer portal; they sign in there with the email
